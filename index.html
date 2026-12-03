@@ -12,14 +12,7 @@
 <meta property="og:image" content="https://images.unsplash.com/photo-1639739767611-cc582846849f?auto=format&fit=crop&w=1200&h=630&q=80">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://images.unsplash.com">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"M Group","slogan":"Le confort à disposition","telephone":"+221778806940","areaServed":"Dakar, Sénégal","address":{"@type":"PostalAddress","addressLocality":"Dakar","addressCountry":"SN"},"description":"Lessive, repassage, ménage, nettoyage Airbnb et prestations pour professionnels."}function photo(i){var v=$('.vis'),p=$('#ph'),u=MEDIA.svc[i];$('#pc').innerHTML=u?'<small>dès</small><b>'+S[i].f+' F</b>':'';if(!u||p._bad){v.classList.remove('has');return}
- p.onerror=function(){p._bad=1;v.classList.remove('has')};p.onload=function(){v.classList.add('has')};if(p.getAttribute('src')!==u){p.src=u}else{v.classList.add('has')}}
-photo(cur);
-var hi=$('#hi');hi.onerror=function(){hi.style.display='none'};hi.src=MEDIA.hero;
-if(MEDIA.video){var hv=$('#hv');hv.src=MEDIA.video;hv.style.display='block';hv.play()}
-var man=$('.man');man.innerHTML=man.textContent.split(' ').map(function(w){return'<span class="wd">'+w+'</span>'}).join(' ');
-var wds=$$('.wd');function ms(){var r=man.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.3)));wds.forEach(function(w,i){w.classList.toggle('lit',i/wds.length<p)})}addEventListener('scroll',ms,{passive:true});ms();
-if(matchMedia('(hover:hover)').matches){var cu=$('.cur'),cx=0,cy=0,tx=0,ty=0;addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY});(function f(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cu.style.transform='translate('+cx+'px,'+cy+'px)';requestAnimationFrame(f)})();document.addEventListener('pointerover',function(e){cu.classList.toggle('h',!!e.target.closest('a,button,.chip'))})}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"M Group","slogan":"Le confort à disposition","telephone":"+221778806940","areaServed":"Dakar, Sénégal","address":{"@type":"PostalAddress","addressLocality":"Dakar","addressCountry":"SN"},"description":"Lessive, repassage, ménage, nettoyage Airbnb et prestations pour professionnels."}
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -295,6 +288,14 @@ b.onclick=function(){go(i)};b.querySelector('.pb').onanimationend=function(){go(
 function go(i){if(i===cur)return;cur=i;$$('.sv').forEach(function(b,k){b.classList.remove('on');if(k==i){void b.offsetWidth;b.classList.add('on')}});
 $$('.il').forEach(function(g,k){g.classList.toggle('on',k==i);if(k==i)g.querySelectorAll('*:not(.m)').forEach(function(e,j){e.style.animationDelay=(j*.05)+'s'})});$('#vn').textContent='0'+(i+1);photo(i)}
 go(0);
+function photo(i){var v=$('.vis'),p=$('#ph'),u=MEDIA.svc[i];$('#pc').innerHTML=u?'<small>dès</small><b>'+S[i].f+' F</b>':'';if(!u||p._bad){v.classList.remove('has');return}
+ p.onerror=function(){p._bad=1;v.classList.remove('has')};p.onload=function(){v.classList.add('has')};if(p.getAttribute('src')!==u){p.src=u}else{v.classList.add('has')}}
+photo(cur);
+var hi=$('#hi');hi.onerror=function(){hi.style.display='none'};hi.src=MEDIA.hero;
+if(MEDIA.video){var hv=$('#hv');hv.src=MEDIA.video;hv.style.display='block';hv.play()}
+var man=$('.man');man.innerHTML=man.textContent.split(' ').map(function(w){return'<span class="wd">'+w+'</span>'}).join(' ');
+var wds=$$('.wd');function ms(){var r=man.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.3)));wds.forEach(function(w,i){w.classList.toggle('lit',i/wds.length<p)})}addEventListener('scroll',ms,{passive:true});ms();
+if(matchMedia('(hover:hover)').matches){var cu=$('.cur'),cx=0,cy=0,tx=0,ty=0;addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY});(function f(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cu.style.transform='translate('+cx+'px,'+cy+'px)';requestAnimationFrame(f)})();document.addEventListener('pointerover',function(e){cu.classList.toggle('h',!!e.target.closest('a,button,.chip'))})}
 // soie animée
 (function(){var c=$('#silk'),x=c.getContext('2d'),w,h,t=0,my=.5,on=1;function rs(){w=c.width=c.offsetWidth;h=c.height=c.offsetHeight}rs();addEventListener('resize',rs);
 addEventListener('pointermove',function(e){my=e.clientY/innerHeight});new IntersectionObserver(function(e){on=e[0].isIntersecting}).observe(c);
